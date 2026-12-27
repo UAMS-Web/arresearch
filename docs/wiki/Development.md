@@ -37,4 +37,4 @@ The pages are kept in [`docs/wiki/`](https://github.com/UAMS-Web/arresearch/tree
 
 - Link between pages with relative links that keep the `.md` extension, for example `[Troubleshooting](Troubleshooting.md)`.
 - Link a file elsewhere in the repository with its full GitHub URL, since the publish does not rewrite those links.
-- Before cutting a release, set the `Written against` line in the footer, and on each page the release leaves accurate, to the new version.
+- Before cutting a release, correct the pages it leaves wrong, then set the `Written against` line in the footer to the new version. No page carries that line itself.
