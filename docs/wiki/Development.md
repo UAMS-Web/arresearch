@@ -1,7 +1,5 @@
 <!-- cspell:ignore uams PCOV -->
 
-Written against v3.3.0.
-
 How changes to the theme are made, checked and shipped. Changes reach `main` through a pull request from a branch linked to an issue, as [`CONTRIBUTING.md`](https://github.com/UAMS-Web/arresearch/blob/main/CONTRIBUTING.md) describes.
 
 ## Requirements

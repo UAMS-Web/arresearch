@@ -1,7 +1,5 @@
 <!-- cspell:ignore UAMS -->
 
-Written against v3.3.0.
-
 The front page is drawn by the theme's `front-page.php`, not by the page's own content. This guide covers what an editor can change from the dashboard, and what needs a change to the theme.
 
 ## What the front page shows
