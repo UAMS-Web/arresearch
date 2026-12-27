@@ -1,7 +1,5 @@
 <!-- cspell:ignore Customizer -->
 
-Written against v3.3.0.
-
 This wiki documents the ARResearch child theme: a Genesis child theme, based on StudioPress's Minimum Pro, that runs the ARResearch site. It covers setting the theme up, editing the front page, every widget area, menu, template and setting the theme adds, the problems people run into, and how the theme is developed. The [README](https://github.com/UAMS-Web/arresearch/blob/main/README.txt) keeps the short install steps and the changelog.
 
 **Getting started**

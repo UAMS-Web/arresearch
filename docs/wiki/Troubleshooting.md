@@ -1,7 +1,5 @@
 <!-- cspell:ignore Customizer UAMS -->
 
-Written against v3.3.0.
-
 - [The front page fails with `Call to undefined function get_field()`](#the-front-page-fails-with-call-to-undefined-function-get_field)
 - [The volunteer count shows 0](#the-volunteer-count-shows-0)
 - [The front page does not show the page's own content](#the-front-page-does-not-show-the-pages-own-content)

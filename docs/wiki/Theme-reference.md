@@ -1,7 +1,5 @@
 <!-- cspell:ignore Customizer dashicons Raleway Lato UAMS -->
 
-Written against v3.3.0.
-
 Everything the theme registers or changes, read from its code. Areas, menus and settings that come from Genesis without change are not repeated here; Genesis's own documentation covers them.
 
 - [Widget areas](#widget-areas)

@@ -1,5 +1,3 @@
-Written against v3.3.0.
-
 At the end of this walkthrough the site runs the ARResearch child theme on top of Genesis, with its three menus assigned, its widget areas filled and the front page showing the volunteer count.
 
 The theme needs WordPress 6.8 or later and PHP 8.2 or later (the `Requires at least` and `Requires PHP` lines in `style.css`).
